@@ -1,0 +1,33 @@
+@import url('./global.css');
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-primary);
+    padding: 10px 60px;
+    border-bottom: 3px solid var(--color-highlight);
+}
+
+ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+li a{
+    color: var(--color-light);
+    text-decoration: none;   
+    font-family: var(--font-body); 
+}
+
+
+.btn-primary {
+    background-color: var(--color-accent);
+    padding: 14px 21px;
+    border: 2px solid var(--color-highlight); 
+    border-radius: 25px;
+    color: var(--color-light);
+    text-decoration: none;
+    font: var(--text-btn);
+    display: inline-block;
+}

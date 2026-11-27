@@ -1,0 +1,16 @@
+:root{
+    --color-primary:#0F2547;
+    --color-accet: #8E1C24;
+    --color-highlight: #D4AF37;
+    --color-light: #FAF6EE;
+    --color-esmerald: #1B4D3E;
+    --color-turquoise: #1D6F8A;
+}
+
+:root{
+    --text-h1: 400 64px 'Bebas Neue', sans-serif;
+    --text-body: 400 18px 'Inter', sans-serif;
+    --text-capition: 400 14px 'Inter', sans-serif;
+    --text-btn: 700 18px 'Inter', sans-serif;
+
+}
